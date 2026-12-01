@@ -14,7 +14,7 @@
     "run_worker_first": ["/api/*", "/iron-frontier", "/iron-frontier/*", "/ai-made-this*"]
   },
   "d1_databases": [
-    { "binding": "DB", "database_name": "play-aboddy", "database_id": "REPLACE_WITH_D1_ID" }
+    { "binding": "DB", "database_name": "play-aboddy", "database_id": "585ceea4-a745-4679-918f-60c9aa9b9b7f" }
   ],
   "services": [
     { "binding": "IRON", "service": "iron-frontier" }
