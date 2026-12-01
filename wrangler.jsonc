@@ -1,0 +1,23 @@
+{
+  // play.aboddy.com: AI MADE THIS arcade + leaderboards, with Iron Frontier under /iron-frontier/.
+  "name": "play-aboddy",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "play.aboddy.com", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/iron-frontier", "/iron-frontier/*", "/ai-made-this*"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "play-aboddy", "database_id": "REPLACE_WITH_D1_ID" }
+  ],
+  "services": [
+    { "binding": "IRON", "service": "iron-frontier" }
+  ],
+  "observability": { "enabled": true }
+}
